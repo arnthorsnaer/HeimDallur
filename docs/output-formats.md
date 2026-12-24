@@ -46,17 +46,17 @@ All outputs below are generated from mock data via the scenario files in
 
 ```text
 
-HEIMDALLUR  2026-05-31 20:50:19 UTC
+HEIMDALLUR  2026-12-24 10:30:01 UTC
 
-INTERNET  ✓ Online  20ms  excellent
+INTERNET  ✓ Online  25ms  excellent
   IP 3/3  ·  DNS 3/3  ·  HTTP 3/3
   All paths healthy
-  ↓ 410 Mbps  ·  ping 32 ms  (0s ago)
+  ↓ 361 Mbps  ·  ping 14 ms  (0s ago)
 
 HOME NETWORK
-  ROUTER  ✓ Online  2ms
+  ROUTER  ✓ Online  1ms
   ✓ Online  1ms  WiFi Garage
-  ✓ Online  5ms  WiFi Main Floor
+  ✓ Online  2ms  WiFi Main Floor
   ✓ Online  2ms  WiFi Upper Floor
   ✓ Online  4ms  WiFi Lower Floor
   LAN  LAN Office
@@ -72,18 +72,18 @@ All monitored devices OK
 
 ```text
 
-HEIMDALLUR  2026-05-31 20:50:19 UTC
+HEIMDALLUR  2026-12-24 10:30:01 UTC
 
-INTERNET  ✗ Offline  105ms  degraded
+INTERNET  ✗ Offline  162ms  degraded
   IP 0/3  ·  DNS 3/3  ·  HTTP 3/3
   No IP connectivity — likely ISP outage
-  ↓ 288 Mbps  ·  ping 26 ms  (0s ago)
+  ↓ 201 Mbps  ·  ping 21 ms  (0s ago)
 
 HOME NETWORK
-  ROUTER  ✓ Online  2ms
-  ✓ Online  3ms  WiFi Garage
+  ROUTER  ✓ Online  1ms
+  ✓ Online  4ms  WiFi Garage
   ✓ Online  2ms  WiFi Main Floor
-  ✓ Online  4ms  WiFi Upper Floor
+  ✓ Online  5ms  WiFi Upper Floor
   ✓ Online  3ms  WiFi Lower Floor
   LAN  LAN Office
   LAN  LAN Media
@@ -99,19 +99,19 @@ PROBLEMS
 
 ```text
 
-HEIMDALLUR  2026-05-31 20:50:19 UTC
+HEIMDALLUR  2026-12-24 10:30:01 UTC
 
 INTERNET  ✗ Offline  timeout
   IP 0/3  ·  DNS 0/3  ·  HTTP 0/3
   No IP connectivity — likely ISP outage
-  ↓ 372 Mbps  ·  ping 8 ms  (0s ago)
+  ↓ 223 Mbps  ·  ping 16 ms  (0s ago)
 
 HOME NETWORK
-  ROUTER  ✓ Online  2ms
-  ✓ Online  4ms  WiFi Garage
+  ROUTER  ✓ Online  3ms
+  ✓ Online  2ms  WiFi Garage
   ✓ Online  3ms  WiFi Main Floor
-  ✓ Online  3ms  WiFi Upper Floor
-  ✓ Online  3ms  WiFi Lower Floor
+  ✓ Online  2ms  WiFi Upper Floor
+  ✓ Online  4ms  WiFi Lower Floor
   LAN  LAN Office
   LAN  LAN Media
   LAN  LAN Router
@@ -126,19 +126,19 @@ PROBLEMS
 
 ```text
 
-HEIMDALLUR  2026-05-31 20:50:19 UTC
+HEIMDALLUR  2026-12-24 10:30:01 UTC
 
-INTERNET  ✓ Online  39ms  excellent
+INTERNET  ✓ Online  26ms  excellent
   IP 3/3  ·  DNS 3/3  ·  HTTP 3/3
   All paths healthy
-  ↓ 441 Mbps  ·  ping 17 ms  (0s ago)
+  ↓ 431 Mbps  ·  ping 8 ms  (0s ago)
 
 HOME NETWORK
   ROUTER  ✗ Offline  timeout
-  ✓ Online  4ms  WiFi Garage
+  ✓ Online  1ms  WiFi Garage
   ✓ Online  1ms  WiFi Main Floor
   ✓ Online  3ms  WiFi Upper Floor
-  ✓ Online  2ms  WiFi Lower Floor
+  ✓ Online  3ms  WiFi Lower Floor
   LAN  LAN Office
   LAN  LAN Media
   LAN  LAN Router
@@ -153,18 +153,18 @@ PROBLEMS
 
 ```text
 
-HEIMDALLUR  2026-05-31 20:50:19 UTC
+HEIMDALLUR  2026-12-24 10:30:01 UTC
 
-INTERNET  ✓ Online  55ms  elevated
+INTERNET  ✓ Online  54ms  elevated
   IP 3/3  ·  DNS 3/3  ·  HTTP 3/3
   All paths healthy
-  ↓ 206 Mbps  ·  ping 27 ms  (0s ago)
+  ↓ 344 Mbps  ·  ping 10 ms  (0s ago)
 
 HOME NETWORK
-  ROUTER  ✓ Online  1ms
-  ✓ Online  5ms  WiFi Garage
-  ✓ Online  3ms  WiFi Main Floor
-  ✓ Online  4ms  WiFi Upper Floor
+  ROUTER  ✓ Online  3ms
+  ✓ Online  2ms  WiFi Garage
+  ✓ Online  1ms  WiFi Main Floor
+  ✓ Online  2ms  WiFi Upper Floor
   ✗ Offline  timeout  WiFi Lower Floor
   LAN  LAN Office
   LAN  LAN Media
@@ -180,18 +180,18 @@ PROBLEMS
 
 ```text
 
-HEIMDALLUR  2026-05-31 20:50:19 UTC
+HEIMDALLUR  2026-12-24 10:30:01 UTC
 
-INTERNET  ✓ Online  24ms  excellent
+INTERNET  ✓ Online  52ms  elevated
   IP 3/3  ·  DNS 3/3  ·  HTTP 3/3
   All paths healthy
-  ↓ 255 Mbps  ·  ping 23 ms  (0s ago)
+  ↓ 387 Mbps  ·  ping 34 ms  (0s ago)
 
 HOME NETWORK
   ROUTER  ✓ Online  2ms
-  ✗ Offline  108ms  WiFi Garage
-  ✓ Online  4ms  WiFi Main Floor
-  ✓ Online  3ms  WiFi Upper Floor
+  ✗ Offline  111ms  WiFi Garage
+  ✓ Online  3ms  WiFi Main Floor
+  ✓ Online  2ms  WiFi Upper Floor
   ✗ Offline  timeout  WiFi Lower Floor
   LAN  LAN Office
   LAN  LAN Media
@@ -212,7 +212,7 @@ PROBLEMS
 
 # Heimdallur Network Status
 
-**Probed:** 2026-05-31 20:50:19 UTC  |  **Interval:** 30s
+**Probed:** 2026-12-24 10:30:01 UTC  |  **Interval:** 30s
 
 ## Summary
 
@@ -222,33 +222,33 @@ PROBLEMS
 
 ## Internet
 
-**Status:** ✅ HEALTHY  |  **Latency (ONT):** 21 ms avg (excellent)  |  **Loss:** 0%
+**Status:** ✅ HEALTHY  |  **Latency (ONT):** 31 ms avg (excellent)  |  **Loss:** 0%
 
 ### IP Reachability
 
 | Target | Status | Latency |
 |--------|--------|---------|
-| Cloudflare (1.1.1.1) | ✅ healthy | 14 ms |
-| Google (8.8.8.8) | ✅ healthy | 21 ms |
-| Quad9 (9.9.9.9) | ✅ healthy | 13 ms |
+| Cloudflare (1.1.1.1) | ✅ healthy | 23 ms |
+| Google (8.8.8.8) | ✅ healthy | 31 ms |
+| Quad9 (9.9.9.9) | ✅ healthy | 18 ms |
 
 ### DNS
 
 | Resolver | Status | Lookup |
 |----------|--------|--------|
-| Cloudflare (cloudflare.com) | ✅ Online | 6 ms |
-| Google (google.com) | ✅ Online | 18 ms |
-| Quad9 (quad9.net) | ✅ Online | 12 ms |
+| Cloudflare (cloudflare.com) | ✅ Online | 14 ms |
+| Google (google.com) | ✅ Online | 12 ms |
+| Quad9 (quad9.net) | ✅ Online | 2 ms |
 
 ### HTTP
 
 | Endpoint | Status | TTFB | Total |
 |----------|--------|------|-------|
-| Cloudflare | ✅ Online | 50 ms | 67 ms |
-| Google | ✅ Online | 63 ms | 73 ms |
-| Microsoft | ✅ Online | 78 ms | 91 ms |
+| Cloudflare | ✅ Online | 77 ms | 96 ms |
+| Google | ✅ Online | 56 ms | 77 ms |
+| Microsoft | ✅ Online | 70 ms | 86 ms |
 
-**Speed test:** ↓ 307 Mbps  |  ping 9 ms  *(0s ago)*
+**Speed test:** ↓ 323 Mbps  |  ping 9 ms  *(0s ago)*
 
 ---
 
@@ -256,202 +256,23 @@ PROBLEMS
 
 ### Router
 
-**Status:** ✅ HEALTHY  |  **Latency:** 3 ms
-**CPU:** 13%  |  **Memory:** 33%  |  **Uptime:** 3d
+**Status:** ✅ HEALTHY  |  **Latency:** 2 ms
+**CPU:** 11%  |  **Memory:** 42%  |  **Uptime:** 3d
 
 ### Groups
 
 #### WiFi Garage
 
-**Gateway `192.0.2.25`:** ✅ 4 ms
+**Gateway `192.0.2.25`:** ✅ 2 ms
 
 **Devices:** 4 / 4 online
 
 | Device | IP | Status | Latency |
 |--------|----|--------|---------|
 | Garage Door Controller | `192.0.2.100` | ✅ healthy | 1 ms |
-| Garage Light | `192.0.2.101` | ✅ healthy | 2 ms |
-| Utility Meter | `192.0.2.102` | ✅ healthy | 1 ms |
-| Workbench Plug | `192.0.2.103` | ✅ healthy | 1 ms |
-
-#### WiFi Main Floor
-
-**Gateway `192.0.2.21`:** ✅ 3 ms
-
-**Devices:** 11 / 11 online
-
-| Device | IP | Status | Latency |
-|--------|----|--------|---------|
-| Entry Light | `192.0.2.110` | ✅ healthy | 2 ms |
-| Kitchen Ceiling Light | `192.0.2.111` | ✅ healthy | 5 ms |
-| Kitchen Counter Light | `192.0.2.112` | ✅ healthy | 2 ms |
-| Dining Room Light | `192.0.2.113` | ✅ healthy | 1 ms |
-| Living Room Light 1 | `192.0.2.114` | ✅ healthy | 1 ms |
-| Living Room Light 2 | `192.0.2.115` | ✅ healthy | 3 ms |
-| Living Room Light 3 | `192.0.2.116` | ✅ healthy | 4 ms |
-| Hallway Light | `192.0.2.117` | ✅ healthy | 4 ms |
-| Porch Light | `192.0.2.118` | ✅ healthy | 1 ms |
-| Plant Light | `192.0.2.119` | ✅ healthy | 2 ms |
-| Coffee Maker | `192.0.2.120` | ✅ healthy | 5 ms |
-
-#### WiFi Upper Floor
-
-**Gateway `192.0.2.22`:** ✅ 3 ms
-
-**Devices:** 2 / 2 online
-
-| Device | IP | Status | Latency |
-|--------|----|--------|---------|
-| Bathroom LED | `192.0.2.130` | ✅ healthy | 2 ms |
-| Thermostat | `192.0.2.131` | ✅ healthy | 5 ms |
-
-#### WiFi Lower Floor
-
-**Gateway `192.0.2.23`:** ✅ 1 ms
-
-**Devices:** 9 / 9 online
-
-| Device | IP | Status | Latency |
-|--------|----|--------|---------|
-| Bedroom Light 1 | `192.0.2.140` | ✅ healthy | 3 ms |
-| Bedroom Light 2 | `192.0.2.141` | ✅ healthy | 1 ms |
-| Lower Bathroom Light | `192.0.2.142` | ✅ healthy | 3 ms |
-| Media Room Light | `192.0.2.143` | ✅ healthy | 3 ms |
-| Laundry Fan | `192.0.2.144` | ✅ healthy | 4 ms |
-| Laundry Room Light | `192.0.2.145` | ✅ healthy | 4 ms |
-| Storage Room Light | `192.0.2.146` | ✅ healthy | 3 ms |
-| Patio Light | `192.0.2.147` | ✅ healthy | 3 ms |
-| Patio Outlet | `192.0.2.148` | ✅ healthy | 3 ms |
-
-#### LAN Office
-
-**Devices:** 2 / 2 online
-
-| Device | IP | Status | Latency |
-|--------|----|--------|---------|
-| Office Workstation | `192.0.2.132` | ✅ healthy | 1 ms |
-| Automation Server | `192.0.2.64` | ✅ healthy | 3 ms |
-
-#### LAN Media
-
-**Devices:** 0 / 0 online
-
-#### LAN Router
-
-**Devices:** 1 / 1 online
-
-| Device | IP | Status | Latency |
-|--------|----|--------|---------|
-| Network Controller | `192.0.2.151` | ✅ healthy | 4 ms |
-
-
----
-
-## All Devices
-
-| Device | IP | Group | Status | Latency |
-|--------|----|-------|--------|---------|
-| Garage Door Controller | `192.0.2.100` | WiFi Garage | ✅ healthy | 1 ms |
-| Garage Light | `192.0.2.101` | WiFi Garage | ✅ healthy | 2 ms |
-| Utility Meter | `192.0.2.102` | WiFi Garage | ✅ healthy | 1 ms |
-| Workbench Plug | `192.0.2.103` | WiFi Garage | ✅ healthy | 1 ms |
-| Entry Light | `192.0.2.110` | WiFi Main Floor | ✅ healthy | 2 ms |
-| Kitchen Ceiling Light | `192.0.2.111` | WiFi Main Floor | ✅ healthy | 5 ms |
-| Kitchen Counter Light | `192.0.2.112` | WiFi Main Floor | ✅ healthy | 2 ms |
-| Dining Room Light | `192.0.2.113` | WiFi Main Floor | ✅ healthy | 1 ms |
-| Living Room Light 1 | `192.0.2.114` | WiFi Main Floor | ✅ healthy | 1 ms |
-| Living Room Light 2 | `192.0.2.115` | WiFi Main Floor | ✅ healthy | 3 ms |
-| Living Room Light 3 | `192.0.2.116` | WiFi Main Floor | ✅ healthy | 4 ms |
-| Hallway Light | `192.0.2.117` | WiFi Main Floor | ✅ healthy | 4 ms |
-| Porch Light | `192.0.2.118` | WiFi Main Floor | ✅ healthy | 1 ms |
-| Plant Light | `192.0.2.119` | WiFi Main Floor | ✅ healthy | 2 ms |
-| Coffee Maker | `192.0.2.120` | WiFi Main Floor | ✅ healthy | 5 ms |
-| Bathroom LED | `192.0.2.130` | WiFi Upper Floor | ✅ healthy | 2 ms |
-| Thermostat | `192.0.2.131` | WiFi Upper Floor | ✅ healthy | 5 ms |
-| Office Workstation | `192.0.2.132` | LAN Office | ✅ healthy | 1 ms |
-| Automation Server | `192.0.2.64` | LAN Office | ✅ healthy | 3 ms |
-| Network Controller | `192.0.2.151` | LAN Router | ✅ healthy | 4 ms |
-| Bedroom Light 1 | `192.0.2.140` | WiFi Lower Floor | ✅ healthy | 3 ms |
-| Bedroom Light 2 | `192.0.2.141` | WiFi Lower Floor | ✅ healthy | 1 ms |
-| Lower Bathroom Light | `192.0.2.142` | WiFi Lower Floor | ✅ healthy | 3 ms |
-| Media Room Light | `192.0.2.143` | WiFi Lower Floor | ✅ healthy | 3 ms |
-| Laundry Fan | `192.0.2.144` | WiFi Lower Floor | ✅ healthy | 4 ms |
-| Laundry Room Light | `192.0.2.145` | WiFi Lower Floor | ✅ healthy | 4 ms |
-| Storage Room Light | `192.0.2.146` | WiFi Lower Floor | ✅ healthy | 3 ms |
-| Patio Light | `192.0.2.147` | WiFi Lower Floor | ✅ healthy | 3 ms |
-| Patio Outlet | `192.0.2.148` | WiFi Lower Floor | ✅ healthy | 3 ms |
-
----
-
-*Generated by Heimdallur · DB: `~/.local/share/heimdallur/events.db`*
-
-### Internet degraded
-
-# Heimdallur Network Status
-
-**Probed:** 2026-05-31 20:50:19 UTC  |  **Interval:** 30s
-
-## Summary
-
-⚠️  1 issue(s) detected — 33 / 33 devices online
-
-- Internet offline — full network unreachable
-
----
-
-## Internet
-
-**Status:** ❌ UNREACHABLE  |  **Latency (ONT):** 162 ms avg (degraded)  |  **Loss:** 0%
-
-### IP Reachability
-
-| Target | Status | Latency |
-|--------|--------|---------|
-| Cloudflare (1.1.1.1) | ⚠️ degraded | 95 ms |
-| Google (8.8.8.8) | ❌ unreachable | 132 ms |
-| Quad9 (9.9.9.9) | ❌ unreachable | 162 ms |
-
-### DNS
-
-| Resolver | Status | Lookup |
-|----------|--------|--------|
-| Cloudflare (cloudflare.com) | ✅ Online | 111 ms |
-| Google (google.com) | ✅ Online | 105 ms |
-| Quad9 (quad9.net) | ✅ Online | 82 ms |
-
-### HTTP
-
-| Endpoint | Status | TTFB | Total |
-|----------|--------|------|-------|
-| Cloudflare | ✅ Online | 301 ms | 342 ms |
-| Google | ✅ Online | 275 ms | 309 ms |
-| Microsoft | ✅ Online | 301 ms | 374 ms |
-
-**Speed test:** ↓ 255 Mbps  |  ping 24 ms  *(0s ago)*
-
----
-
-## Home Network
-
-### Router
-
-**Status:** ✅ HEALTHY  |  **Latency:** 1 ms
-**CPU:** 15%  |  **Memory:** 45%  |  **Uptime:** 3d
-
-### Groups
-
-#### WiFi Garage
-
-**Gateway `192.0.2.25`:** ✅ 5 ms
-
-**Devices:** 4 / 4 online
-
-| Device | IP | Status | Latency |
-|--------|----|--------|---------|
-| Garage Door Controller | `192.0.2.100` | ✅ healthy | 3 ms |
-| Garage Light | `192.0.2.101` | ✅ healthy | 3 ms |
-| Utility Meter | `192.0.2.102` | ✅ healthy | 1 ms |
-| Workbench Plug | `192.0.2.103` | ✅ healthy | 3 ms |
+| Garage Light | `192.0.2.101` | ✅ healthy | 4 ms |
+| Utility Meter | `192.0.2.102` | ✅ healthy | 3 ms |
+| Workbench Plug | `192.0.2.103` | ✅ healthy | 2 ms |
 
 #### WiFi Main Floor
 
@@ -461,46 +282,46 @@ PROBLEMS
 
 | Device | IP | Status | Latency |
 |--------|----|--------|---------|
-| Entry Light | `192.0.2.110` | ✅ healthy | 1 ms |
-| Kitchen Ceiling Light | `192.0.2.111` | ✅ healthy | 4 ms |
-| Kitchen Counter Light | `192.0.2.112` | ✅ healthy | 1 ms |
-| Dining Room Light | `192.0.2.113` | ✅ healthy | 1 ms |
-| Living Room Light 1 | `192.0.2.114` | ✅ healthy | 3 ms |
-| Living Room Light 2 | `192.0.2.115` | ✅ healthy | 2 ms |
-| Living Room Light 3 | `192.0.2.116` | ✅ healthy | 1 ms |
-| Hallway Light | `192.0.2.117` | ✅ healthy | 2 ms |
-| Porch Light | `192.0.2.118` | ✅ healthy | 4 ms |
-| Plant Light | `192.0.2.119` | ✅ healthy | 4 ms |
+| Entry Light | `192.0.2.110` | ✅ healthy | 4 ms |
+| Kitchen Ceiling Light | `192.0.2.111` | ✅ healthy | 1 ms |
+| Kitchen Counter Light | `192.0.2.112` | ✅ healthy | 2 ms |
+| Dining Room Light | `192.0.2.113` | ✅ healthy | 3 ms |
+| Living Room Light 1 | `192.0.2.114` | ✅ healthy | 5 ms |
+| Living Room Light 2 | `192.0.2.115` | ✅ healthy | 3 ms |
+| Living Room Light 3 | `192.0.2.116` | ✅ healthy | 2 ms |
+| Hallway Light | `192.0.2.117` | ✅ healthy | 4 ms |
+| Porch Light | `192.0.2.118` | ✅ healthy | 2 ms |
+| Plant Light | `192.0.2.119` | ✅ healthy | 3 ms |
 | Coffee Maker | `192.0.2.120` | ✅ healthy | 3 ms |
 
 #### WiFi Upper Floor
 
-**Gateway `192.0.2.22`:** ✅ 1 ms
+**Gateway `192.0.2.22`:** ✅ 3 ms
 
 **Devices:** 2 / 2 online
 
 | Device | IP | Status | Latency |
 |--------|----|--------|---------|
 | Bathroom LED | `192.0.2.130` | ✅ healthy | 4 ms |
-| Thermostat | `192.0.2.131` | ✅ healthy | 1 ms |
+| Thermostat | `192.0.2.131` | ✅ healthy | 3 ms |
 
 #### WiFi Lower Floor
 
-**Gateway `192.0.2.23`:** ✅ 2 ms
+**Gateway `192.0.2.23`:** ✅ 4 ms
 
 **Devices:** 9 / 9 online
 
 | Device | IP | Status | Latency |
 |--------|----|--------|---------|
-| Bedroom Light 1 | `192.0.2.140` | ✅ healthy | 4 ms |
-| Bedroom Light 2 | `192.0.2.141` | ✅ healthy | 4 ms |
-| Lower Bathroom Light | `192.0.2.142` | ✅ healthy | 1 ms |
+| Bedroom Light 1 | `192.0.2.140` | ✅ healthy | 5 ms |
+| Bedroom Light 2 | `192.0.2.141` | ✅ healthy | 1 ms |
+| Lower Bathroom Light | `192.0.2.142` | ✅ healthy | 4 ms |
 | Media Room Light | `192.0.2.143` | ✅ healthy | 4 ms |
-| Laundry Fan | `192.0.2.144` | ✅ healthy | 4 ms |
+| Laundry Fan | `192.0.2.144` | ✅ healthy | 3 ms |
 | Laundry Room Light | `192.0.2.145` | ✅ healthy | 1 ms |
-| Storage Room Light | `192.0.2.146` | ✅ healthy | 2 ms |
-| Patio Light | `192.0.2.147` | ✅ healthy | 4 ms |
-| Patio Outlet | `192.0.2.148` | ✅ healthy | 4 ms |
+| Storage Room Light | `192.0.2.146` | ✅ healthy | 4 ms |
+| Patio Light | `192.0.2.147` | ✅ healthy | 2 ms |
+| Patio Outlet | `192.0.2.148` | ✅ healthy | 2 ms |
 
 #### LAN Office
 
@@ -509,7 +330,7 @@ PROBLEMS
 | Device | IP | Status | Latency |
 |--------|----|--------|---------|
 | Office Workstation | `192.0.2.132` | ✅ healthy | 2 ms |
-| Automation Server | `192.0.2.64` | ✅ healthy | 3 ms |
+| Automation Server | `192.0.2.64` | ✅ healthy | 4 ms |
 
 #### LAN Media
 
@@ -521,7 +342,184 @@ PROBLEMS
 
 | Device | IP | Status | Latency |
 |--------|----|--------|---------|
-| Network Controller | `192.0.2.151` | ✅ healthy | 4 ms |
+| Network Controller | `192.0.2.151` | ✅ healthy | 5 ms |
+
+
+---
+
+## All Devices
+
+| Device | IP | Group | Status | Latency |
+|--------|----|-------|--------|---------|
+| Garage Door Controller | `192.0.2.100` | WiFi Garage | ✅ healthy | 1 ms |
+| Garage Light | `192.0.2.101` | WiFi Garage | ✅ healthy | 4 ms |
+| Utility Meter | `192.0.2.102` | WiFi Garage | ✅ healthy | 3 ms |
+| Workbench Plug | `192.0.2.103` | WiFi Garage | ✅ healthy | 2 ms |
+| Entry Light | `192.0.2.110` | WiFi Main Floor | ✅ healthy | 4 ms |
+| Kitchen Ceiling Light | `192.0.2.111` | WiFi Main Floor | ✅ healthy | 1 ms |
+| Kitchen Counter Light | `192.0.2.112` | WiFi Main Floor | ✅ healthy | 2 ms |
+| Dining Room Light | `192.0.2.113` | WiFi Main Floor | ✅ healthy | 3 ms |
+| Living Room Light 1 | `192.0.2.114` | WiFi Main Floor | ✅ healthy | 5 ms |
+| Living Room Light 2 | `192.0.2.115` | WiFi Main Floor | ✅ healthy | 3 ms |
+| Living Room Light 3 | `192.0.2.116` | WiFi Main Floor | ✅ healthy | 2 ms |
+| Hallway Light | `192.0.2.117` | WiFi Main Floor | ✅ healthy | 4 ms |
+| Porch Light | `192.0.2.118` | WiFi Main Floor | ✅ healthy | 2 ms |
+| Plant Light | `192.0.2.119` | WiFi Main Floor | ✅ healthy | 3 ms |
+| Coffee Maker | `192.0.2.120` | WiFi Main Floor | ✅ healthy | 3 ms |
+| Bathroom LED | `192.0.2.130` | WiFi Upper Floor | ✅ healthy | 4 ms |
+| Thermostat | `192.0.2.131` | WiFi Upper Floor | ✅ healthy | 3 ms |
+| Office Workstation | `192.0.2.132` | LAN Office | ✅ healthy | 2 ms |
+| Automation Server | `192.0.2.64` | LAN Office | ✅ healthy | 4 ms |
+| Network Controller | `192.0.2.151` | LAN Router | ✅ healthy | 5 ms |
+| Bedroom Light 1 | `192.0.2.140` | WiFi Lower Floor | ✅ healthy | 5 ms |
+| Bedroom Light 2 | `192.0.2.141` | WiFi Lower Floor | ✅ healthy | 1 ms |
+| Lower Bathroom Light | `192.0.2.142` | WiFi Lower Floor | ✅ healthy | 4 ms |
+| Media Room Light | `192.0.2.143` | WiFi Lower Floor | ✅ healthy | 4 ms |
+| Laundry Fan | `192.0.2.144` | WiFi Lower Floor | ✅ healthy | 3 ms |
+| Laundry Room Light | `192.0.2.145` | WiFi Lower Floor | ✅ healthy | 1 ms |
+| Storage Room Light | `192.0.2.146` | WiFi Lower Floor | ✅ healthy | 4 ms |
+| Patio Light | `192.0.2.147` | WiFi Lower Floor | ✅ healthy | 2 ms |
+| Patio Outlet | `192.0.2.148` | WiFi Lower Floor | ✅ healthy | 2 ms |
+
+---
+
+*Generated by Heimdallur · DB: `~/.local/share/heimdallur/events.db`*
+
+### Internet degraded
+
+# Heimdallur Network Status
+
+**Probed:** 2026-12-24 10:30:01 UTC  |  **Interval:** 30s
+
+## Summary
+
+✅ All systems healthy — 33 / 33 devices online
+
+---
+
+## Internet
+
+**Status:** ⚠️ DEGRADED  |  **Latency (ONT):** 95 ms avg (elevated)  |  **Loss:** 0%
+
+### IP Reachability
+
+| Target | Status | Latency |
+|--------|--------|---------|
+| Cloudflare (1.1.1.1) | ❌ unreachable | 126 ms |
+| Google (8.8.8.8) | ❌ unreachable | 169 ms |
+| Quad9 (9.9.9.9) | ❌ unreachable | 135 ms |
+
+### DNS
+
+| Resolver | Status | Lookup |
+|----------|--------|--------|
+| Cloudflare (cloudflare.com) | ✅ Online | 85 ms |
+| Google (google.com) | ✅ Online | 67 ms |
+| Quad9 (quad9.net) | ✅ Online | 83 ms |
+
+### HTTP
+
+| Endpoint | Status | TTFB | Total |
+|----------|--------|------|-------|
+| Cloudflare | ✅ Online | 311 ms | 372 ms |
+| Google | ✅ Online | 262 ms | 294 ms |
+| Microsoft | ✅ Online | 269 ms | 319 ms |
+
+**Speed test:** ↓ 372 Mbps  |  ping 27 ms  *(0s ago)*
+
+---
+
+## Home Network
+
+### Router
+
+**Status:** ✅ HEALTHY  |  **Latency:** 1 ms
+**CPU:** 11%  |  **Memory:** 46%  |  **Uptime:** 3d
+
+### Groups
+
+#### WiFi Garage
+
+**Gateway `192.0.2.25`:** ✅ 2 ms
+
+**Devices:** 4 / 4 online
+
+| Device | IP | Status | Latency |
+|--------|----|--------|---------|
+| Garage Door Controller | `192.0.2.100` | ✅ healthy | 3 ms |
+| Garage Light | `192.0.2.101` | ✅ healthy | 4 ms |
+| Utility Meter | `192.0.2.102` | ✅ healthy | 3 ms |
+| Workbench Plug | `192.0.2.103` | ✅ healthy | 1 ms |
+
+#### WiFi Main Floor
+
+**Gateway `192.0.2.21`:** ✅ 1 ms
+
+**Devices:** 11 / 11 online
+
+| Device | IP | Status | Latency |
+|--------|----|--------|---------|
+| Entry Light | `192.0.2.110` | ✅ healthy | 2 ms |
+| Kitchen Ceiling Light | `192.0.2.111` | ✅ healthy | 4 ms |
+| Kitchen Counter Light | `192.0.2.112` | ✅ healthy | 2 ms |
+| Dining Room Light | `192.0.2.113` | ✅ healthy | 3 ms |
+| Living Room Light 1 | `192.0.2.114` | ✅ healthy | 5 ms |
+| Living Room Light 2 | `192.0.2.115` | ✅ healthy | 2 ms |
+| Living Room Light 3 | `192.0.2.116` | ✅ healthy | 3 ms |
+| Hallway Light | `192.0.2.117` | ✅ healthy | 4 ms |
+| Porch Light | `192.0.2.118` | ✅ healthy | 4 ms |
+| Plant Light | `192.0.2.119` | ✅ healthy | 5 ms |
+| Coffee Maker | `192.0.2.120` | ✅ healthy | 3 ms |
+
+#### WiFi Upper Floor
+
+**Gateway `192.0.2.22`:** ✅ 3 ms
+
+**Devices:** 2 / 2 online
+
+| Device | IP | Status | Latency |
+|--------|----|--------|---------|
+| Bathroom LED | `192.0.2.130` | ✅ healthy | 3 ms |
+| Thermostat | `192.0.2.131` | ✅ healthy | 4 ms |
+
+#### WiFi Lower Floor
+
+**Gateway `192.0.2.23`:** ✅ 4 ms
+
+**Devices:** 9 / 9 online
+
+| Device | IP | Status | Latency |
+|--------|----|--------|---------|
+| Bedroom Light 1 | `192.0.2.140` | ✅ healthy | 4 ms |
+| Bedroom Light 2 | `192.0.2.141` | ✅ healthy | 4 ms |
+| Lower Bathroom Light | `192.0.2.142` | ✅ healthy | 3 ms |
+| Media Room Light | `192.0.2.143` | ✅ healthy | 3 ms |
+| Laundry Fan | `192.0.2.144` | ✅ healthy | 4 ms |
+| Laundry Room Light | `192.0.2.145` | ✅ healthy | 4 ms |
+| Storage Room Light | `192.0.2.146` | ✅ healthy | 4 ms |
+| Patio Light | `192.0.2.147` | ✅ healthy | 1 ms |
+| Patio Outlet | `192.0.2.148` | ✅ healthy | 4 ms |
+
+#### LAN Office
+
+**Devices:** 2 / 2 online
+
+| Device | IP | Status | Latency |
+|--------|----|--------|---------|
+| Office Workstation | `192.0.2.132` | ✅ healthy | 2 ms |
+| Automation Server | `192.0.2.64` | ✅ healthy | 4 ms |
+
+#### LAN Media
+
+**Devices:** 0 / 0 online
+
+#### LAN Router
+
+**Devices:** 1 / 1 online
+
+| Device | IP | Status | Latency |
+|--------|----|--------|---------|
+| Network Controller | `192.0.2.151` | ✅ healthy | 2 ms |
 
 
 ---
@@ -531,33 +529,33 @@ PROBLEMS
 | Device | IP | Group | Status | Latency |
 |--------|----|-------|--------|---------|
 | Garage Door Controller | `192.0.2.100` | WiFi Garage | ✅ healthy | 3 ms |
-| Garage Light | `192.0.2.101` | WiFi Garage | ✅ healthy | 3 ms |
-| Utility Meter | `192.0.2.102` | WiFi Garage | ✅ healthy | 1 ms |
-| Workbench Plug | `192.0.2.103` | WiFi Garage | ✅ healthy | 3 ms |
-| Entry Light | `192.0.2.110` | WiFi Main Floor | ✅ healthy | 1 ms |
+| Garage Light | `192.0.2.101` | WiFi Garage | ✅ healthy | 4 ms |
+| Utility Meter | `192.0.2.102` | WiFi Garage | ✅ healthy | 3 ms |
+| Workbench Plug | `192.0.2.103` | WiFi Garage | ✅ healthy | 1 ms |
+| Entry Light | `192.0.2.110` | WiFi Main Floor | ✅ healthy | 2 ms |
 | Kitchen Ceiling Light | `192.0.2.111` | WiFi Main Floor | ✅ healthy | 4 ms |
-| Kitchen Counter Light | `192.0.2.112` | WiFi Main Floor | ✅ healthy | 1 ms |
-| Dining Room Light | `192.0.2.113` | WiFi Main Floor | ✅ healthy | 1 ms |
-| Living Room Light 1 | `192.0.2.114` | WiFi Main Floor | ✅ healthy | 3 ms |
+| Kitchen Counter Light | `192.0.2.112` | WiFi Main Floor | ✅ healthy | 2 ms |
+| Dining Room Light | `192.0.2.113` | WiFi Main Floor | ✅ healthy | 3 ms |
+| Living Room Light 1 | `192.0.2.114` | WiFi Main Floor | ✅ healthy | 5 ms |
 | Living Room Light 2 | `192.0.2.115` | WiFi Main Floor | ✅ healthy | 2 ms |
-| Living Room Light 3 | `192.0.2.116` | WiFi Main Floor | ✅ healthy | 1 ms |
-| Hallway Light | `192.0.2.117` | WiFi Main Floor | ✅ healthy | 2 ms |
+| Living Room Light 3 | `192.0.2.116` | WiFi Main Floor | ✅ healthy | 3 ms |
+| Hallway Light | `192.0.2.117` | WiFi Main Floor | ✅ healthy | 4 ms |
 | Porch Light | `192.0.2.118` | WiFi Main Floor | ✅ healthy | 4 ms |
-| Plant Light | `192.0.2.119` | WiFi Main Floor | ✅ healthy | 4 ms |
+| Plant Light | `192.0.2.119` | WiFi Main Floor | ✅ healthy | 5 ms |
 | Coffee Maker | `192.0.2.120` | WiFi Main Floor | ✅ healthy | 3 ms |
-| Bathroom LED | `192.0.2.130` | WiFi Upper Floor | ✅ healthy | 4 ms |
-| Thermostat | `192.0.2.131` | WiFi Upper Floor | ✅ healthy | 1 ms |
+| Bathroom LED | `192.0.2.130` | WiFi Upper Floor | ✅ healthy | 3 ms |
+| Thermostat | `192.0.2.131` | WiFi Upper Floor | ✅ healthy | 4 ms |
 | Office Workstation | `192.0.2.132` | LAN Office | ✅ healthy | 2 ms |
-| Automation Server | `192.0.2.64` | LAN Office | ✅ healthy | 3 ms |
-| Network Controller | `192.0.2.151` | LAN Router | ✅ healthy | 4 ms |
+| Automation Server | `192.0.2.64` | LAN Office | ✅ healthy | 4 ms |
+| Network Controller | `192.0.2.151` | LAN Router | ✅ healthy | 2 ms |
 | Bedroom Light 1 | `192.0.2.140` | WiFi Lower Floor | ✅ healthy | 4 ms |
 | Bedroom Light 2 | `192.0.2.141` | WiFi Lower Floor | ✅ healthy | 4 ms |
-| Lower Bathroom Light | `192.0.2.142` | WiFi Lower Floor | ✅ healthy | 1 ms |
-| Media Room Light | `192.0.2.143` | WiFi Lower Floor | ✅ healthy | 4 ms |
+| Lower Bathroom Light | `192.0.2.142` | WiFi Lower Floor | ✅ healthy | 3 ms |
+| Media Room Light | `192.0.2.143` | WiFi Lower Floor | ✅ healthy | 3 ms |
 | Laundry Fan | `192.0.2.144` | WiFi Lower Floor | ✅ healthy | 4 ms |
-| Laundry Room Light | `192.0.2.145` | WiFi Lower Floor | ✅ healthy | 1 ms |
-| Storage Room Light | `192.0.2.146` | WiFi Lower Floor | ✅ healthy | 2 ms |
-| Patio Light | `192.0.2.147` | WiFi Lower Floor | ✅ healthy | 4 ms |
+| Laundry Room Light | `192.0.2.145` | WiFi Lower Floor | ✅ healthy | 4 ms |
+| Storage Room Light | `192.0.2.146` | WiFi Lower Floor | ✅ healthy | 4 ms |
+| Patio Light | `192.0.2.147` | WiFi Lower Floor | ✅ healthy | 1 ms |
 | Patio Outlet | `192.0.2.148` | WiFi Lower Floor | ✅ healthy | 4 ms |
 
 ---
@@ -568,7 +566,7 @@ PROBLEMS
 
 # Heimdallur Network Status
 
-**Probed:** 2026-05-31 20:50:19 UTC  |  **Interval:** 30s
+**Probed:** 2026-12-24 10:30:01 UTC  |  **Interval:** 30s
 
 ## Summary
 
@@ -606,365 +604,7 @@ PROBLEMS
 | Google | ❌ Offline | — | — |
 | Microsoft | ❌ Offline | — | — |
 
-**Speed test:** ↓ 427 Mbps  |  ping 19 ms  *(0s ago)*
-
----
-
-## Home Network
-
-### Router
-
-**Status:** ✅ HEALTHY  |  **Latency:** 2 ms
-**CPU:** 6%  |  **Memory:** 33%  |  **Uptime:** 3d
-
-### Groups
-
-#### WiFi Garage
-
-**Gateway `192.0.2.25`:** ✅ 1 ms
-
-**Devices:** 4 / 4 online
-
-| Device | IP | Status | Latency |
-|--------|----|--------|---------|
-| Garage Door Controller | `192.0.2.100` | ✅ healthy | 1 ms |
-| Garage Light | `192.0.2.101` | ✅ healthy | 4 ms |
-| Utility Meter | `192.0.2.102` | ✅ healthy | 2 ms |
-| Workbench Plug | `192.0.2.103` | ✅ healthy | 5 ms |
-
-#### WiFi Main Floor
-
-**Gateway `192.0.2.21`:** ✅ 5 ms
-
-**Devices:** 11 / 11 online
-
-| Device | IP | Status | Latency |
-|--------|----|--------|---------|
-| Entry Light | `192.0.2.110` | ✅ healthy | 4 ms |
-| Kitchen Ceiling Light | `192.0.2.111` | ✅ healthy | 5 ms |
-| Kitchen Counter Light | `192.0.2.112` | ✅ healthy | 3 ms |
-| Dining Room Light | `192.0.2.113` | ✅ healthy | 1 ms |
-| Living Room Light 1 | `192.0.2.114` | ✅ healthy | 3 ms |
-| Living Room Light 2 | `192.0.2.115` | ✅ healthy | 5 ms |
-| Living Room Light 3 | `192.0.2.116` | ✅ healthy | 3 ms |
-| Hallway Light | `192.0.2.117` | ✅ healthy | 3 ms |
-| Porch Light | `192.0.2.118` | ✅ healthy | 3 ms |
-| Plant Light | `192.0.2.119` | ✅ healthy | 4 ms |
-| Coffee Maker | `192.0.2.120` | ✅ healthy | 3 ms |
-
-#### WiFi Upper Floor
-
-**Gateway `192.0.2.22`:** ✅ 3 ms
-
-**Devices:** 2 / 2 online
-
-| Device | IP | Status | Latency |
-|--------|----|--------|---------|
-| Bathroom LED | `192.0.2.130` | ✅ healthy | 3 ms |
-| Thermostat | `192.0.2.131` | ✅ healthy | 3 ms |
-
-#### WiFi Lower Floor
-
-**Gateway `192.0.2.23`:** ✅ 2 ms
-
-**Devices:** 9 / 9 online
-
-| Device | IP | Status | Latency |
-|--------|----|--------|---------|
-| Bedroom Light 1 | `192.0.2.140` | ✅ healthy | 2 ms |
-| Bedroom Light 2 | `192.0.2.141` | ✅ healthy | 3 ms |
-| Lower Bathroom Light | `192.0.2.142` | ✅ healthy | 2 ms |
-| Media Room Light | `192.0.2.143` | ✅ healthy | 2 ms |
-| Laundry Fan | `192.0.2.144` | ✅ healthy | 2 ms |
-| Laundry Room Light | `192.0.2.145` | ✅ healthy | 5 ms |
-| Storage Room Light | `192.0.2.146` | ✅ healthy | 2 ms |
-| Patio Light | `192.0.2.147` | ✅ healthy | 4 ms |
-| Patio Outlet | `192.0.2.148` | ✅ healthy | 1 ms |
-
-#### LAN Office
-
-**Devices:** 2 / 2 online
-
-| Device | IP | Status | Latency |
-|--------|----|--------|---------|
-| Office Workstation | `192.0.2.132` | ✅ healthy | 2 ms |
-| Automation Server | `192.0.2.64` | ✅ healthy | 2 ms |
-
-#### LAN Media
-
-**Devices:** 0 / 0 online
-
-#### LAN Router
-
-**Devices:** 1 / 1 online
-
-| Device | IP | Status | Latency |
-|--------|----|--------|---------|
-| Network Controller | `192.0.2.151` | ✅ healthy | 3 ms |
-
-
----
-
-## All Devices
-
-| Device | IP | Group | Status | Latency |
-|--------|----|-------|--------|---------|
-| Garage Door Controller | `192.0.2.100` | WiFi Garage | ✅ healthy | 1 ms |
-| Garage Light | `192.0.2.101` | WiFi Garage | ✅ healthy | 4 ms |
-| Utility Meter | `192.0.2.102` | WiFi Garage | ✅ healthy | 2 ms |
-| Workbench Plug | `192.0.2.103` | WiFi Garage | ✅ healthy | 5 ms |
-| Entry Light | `192.0.2.110` | WiFi Main Floor | ✅ healthy | 4 ms |
-| Kitchen Ceiling Light | `192.0.2.111` | WiFi Main Floor | ✅ healthy | 5 ms |
-| Kitchen Counter Light | `192.0.2.112` | WiFi Main Floor | ✅ healthy | 3 ms |
-| Dining Room Light | `192.0.2.113` | WiFi Main Floor | ✅ healthy | 1 ms |
-| Living Room Light 1 | `192.0.2.114` | WiFi Main Floor | ✅ healthy | 3 ms |
-| Living Room Light 2 | `192.0.2.115` | WiFi Main Floor | ✅ healthy | 5 ms |
-| Living Room Light 3 | `192.0.2.116` | WiFi Main Floor | ✅ healthy | 3 ms |
-| Hallway Light | `192.0.2.117` | WiFi Main Floor | ✅ healthy | 3 ms |
-| Porch Light | `192.0.2.118` | WiFi Main Floor | ✅ healthy | 3 ms |
-| Plant Light | `192.0.2.119` | WiFi Main Floor | ✅ healthy | 4 ms |
-| Coffee Maker | `192.0.2.120` | WiFi Main Floor | ✅ healthy | 3 ms |
-| Bathroom LED | `192.0.2.130` | WiFi Upper Floor | ✅ healthy | 3 ms |
-| Thermostat | `192.0.2.131` | WiFi Upper Floor | ✅ healthy | 3 ms |
-| Office Workstation | `192.0.2.132` | LAN Office | ✅ healthy | 2 ms |
-| Automation Server | `192.0.2.64` | LAN Office | ✅ healthy | 2 ms |
-| Network Controller | `192.0.2.151` | LAN Router | ✅ healthy | 3 ms |
-| Bedroom Light 1 | `192.0.2.140` | WiFi Lower Floor | ✅ healthy | 2 ms |
-| Bedroom Light 2 | `192.0.2.141` | WiFi Lower Floor | ✅ healthy | 3 ms |
-| Lower Bathroom Light | `192.0.2.142` | WiFi Lower Floor | ✅ healthy | 2 ms |
-| Media Room Light | `192.0.2.143` | WiFi Lower Floor | ✅ healthy | 2 ms |
-| Laundry Fan | `192.0.2.144` | WiFi Lower Floor | ✅ healthy | 2 ms |
-| Laundry Room Light | `192.0.2.145` | WiFi Lower Floor | ✅ healthy | 5 ms |
-| Storage Room Light | `192.0.2.146` | WiFi Lower Floor | ✅ healthy | 2 ms |
-| Patio Light | `192.0.2.147` | WiFi Lower Floor | ✅ healthy | 4 ms |
-| Patio Outlet | `192.0.2.148` | WiFi Lower Floor | ✅ healthy | 1 ms |
-
----
-
-*Generated by Heimdallur · DB: `~/.local/share/heimdallur/events.db`*
-
-### Router offline
-
-# Heimdallur Network Status
-
-**Probed:** 2026-05-31 20:50:19 UTC  |  **Interval:** 30s
-
-## Summary
-
-⚠️  1 issue(s) detected — 33 / 33 devices online
-
-- Router offline — home network affected
-
----
-
-## Internet
-
-**Status:** ✅ HEALTHY  |  **Latency (ONT):** 47 ms avg (excellent)  |  **Loss:** 0%
-
-### IP Reachability
-
-| Target | Status | Latency |
-|--------|--------|---------|
-| Cloudflare (1.1.1.1) | ✅ healthy | 19 ms |
-| Google (8.8.8.8) | ✅ healthy | 35 ms |
-| Quad9 (9.9.9.9) | ✅ healthy | 24 ms |
-
-### DNS
-
-| Resolver | Status | Lookup |
-|----------|--------|--------|
-| Cloudflare (cloudflare.com) | ✅ Online | 15 ms |
-| Google (google.com) | ✅ Online | 15 ms |
-| Quad9 (quad9.net) | ✅ Online | 12 ms |
-
-### HTTP
-
-| Endpoint | Status | TTFB | Total |
-|----------|--------|------|-------|
-| Cloudflare | ✅ Online | 60 ms | 74 ms |
-| Google | ✅ Online | 75 ms | 98 ms |
-| Microsoft | ✅ Online | 87 ms | 109 ms |
-
-**Speed test:** ↓ 322 Mbps  |  ping 32 ms  *(0s ago)*
-
----
-
-## Home Network
-
-### Router
-
-**Status:** ❌ UNREACHABLE  |  **Latency:** —
-**CPU:** 15%  |  **Memory:** 36%  |  **Uptime:** 3d
-
-### Groups
-
-#### WiFi Garage
-
-**Gateway `192.0.2.25`:** ✅ 5 ms
-
-**Devices:** 4 / 4 online
-
-| Device | IP | Status | Latency |
-|--------|----|--------|---------|
-| Garage Door Controller | `192.0.2.100` | ✅ healthy | 4 ms |
-| Garage Light | `192.0.2.101` | ✅ healthy | 3 ms |
-| Utility Meter | `192.0.2.102` | ✅ healthy | 3 ms |
-| Workbench Plug | `192.0.2.103` | ✅ healthy | 3 ms |
-
-#### WiFi Main Floor
-
-**Gateway `192.0.2.21`:** ✅ 3 ms
-
-**Devices:** 11 / 11 online
-
-| Device | IP | Status | Latency |
-|--------|----|--------|---------|
-| Entry Light | `192.0.2.110` | ✅ healthy | 1 ms |
-| Kitchen Ceiling Light | `192.0.2.111` | ✅ healthy | 4 ms |
-| Kitchen Counter Light | `192.0.2.112` | ✅ healthy | 2 ms |
-| Dining Room Light | `192.0.2.113` | ✅ healthy | 3 ms |
-| Living Room Light 1 | `192.0.2.114` | ✅ healthy | 3 ms |
-| Living Room Light 2 | `192.0.2.115` | ✅ healthy | 4 ms |
-| Living Room Light 3 | `192.0.2.116` | ✅ healthy | 4 ms |
-| Hallway Light | `192.0.2.117` | ✅ healthy | 3 ms |
-| Porch Light | `192.0.2.118` | ✅ healthy | 4 ms |
-| Plant Light | `192.0.2.119` | ✅ healthy | 3 ms |
-| Coffee Maker | `192.0.2.120` | ✅ healthy | 1 ms |
-
-#### WiFi Upper Floor
-
-**Gateway `192.0.2.22`:** ✅ 5 ms
-
-**Devices:** 2 / 2 online
-
-| Device | IP | Status | Latency |
-|--------|----|--------|---------|
-| Bathroom LED | `192.0.2.130` | ✅ healthy | 2 ms |
-| Thermostat | `192.0.2.131` | ✅ healthy | 3 ms |
-
-#### WiFi Lower Floor
-
-**Gateway `192.0.2.23`:** ✅ 1 ms
-
-**Devices:** 9 / 9 online
-
-| Device | IP | Status | Latency |
-|--------|----|--------|---------|
-| Bedroom Light 1 | `192.0.2.140` | ✅ healthy | 1 ms |
-| Bedroom Light 2 | `192.0.2.141` | ✅ healthy | 3 ms |
-| Lower Bathroom Light | `192.0.2.142` | ✅ healthy | 5 ms |
-| Media Room Light | `192.0.2.143` | ✅ healthy | 3 ms |
-| Laundry Fan | `192.0.2.144` | ✅ healthy | 1 ms |
-| Laundry Room Light | `192.0.2.145` | ✅ healthy | 1 ms |
-| Storage Room Light | `192.0.2.146` | ✅ healthy | 3 ms |
-| Patio Light | `192.0.2.147` | ✅ healthy | 3 ms |
-| Patio Outlet | `192.0.2.148` | ✅ healthy | 1 ms |
-
-#### LAN Office
-
-**Devices:** 2 / 2 online
-
-| Device | IP | Status | Latency |
-|--------|----|--------|---------|
-| Office Workstation | `192.0.2.132` | ✅ healthy | 3 ms |
-| Automation Server | `192.0.2.64` | ✅ healthy | 2 ms |
-
-#### LAN Media
-
-**Devices:** 0 / 0 online
-
-#### LAN Router
-
-**Devices:** 1 / 1 online
-
-| Device | IP | Status | Latency |
-|--------|----|--------|---------|
-| Network Controller | `192.0.2.151` | ✅ healthy | 5 ms |
-
-
----
-
-## All Devices
-
-| Device | IP | Group | Status | Latency |
-|--------|----|-------|--------|---------|
-| Garage Door Controller | `192.0.2.100` | WiFi Garage | ✅ healthy | 4 ms |
-| Garage Light | `192.0.2.101` | WiFi Garage | ✅ healthy | 3 ms |
-| Utility Meter | `192.0.2.102` | WiFi Garage | ✅ healthy | 3 ms |
-| Workbench Plug | `192.0.2.103` | WiFi Garage | ✅ healthy | 3 ms |
-| Entry Light | `192.0.2.110` | WiFi Main Floor | ✅ healthy | 1 ms |
-| Kitchen Ceiling Light | `192.0.2.111` | WiFi Main Floor | ✅ healthy | 4 ms |
-| Kitchen Counter Light | `192.0.2.112` | WiFi Main Floor | ✅ healthy | 2 ms |
-| Dining Room Light | `192.0.2.113` | WiFi Main Floor | ✅ healthy | 3 ms |
-| Living Room Light 1 | `192.0.2.114` | WiFi Main Floor | ✅ healthy | 3 ms |
-| Living Room Light 2 | `192.0.2.115` | WiFi Main Floor | ✅ healthy | 4 ms |
-| Living Room Light 3 | `192.0.2.116` | WiFi Main Floor | ✅ healthy | 4 ms |
-| Hallway Light | `192.0.2.117` | WiFi Main Floor | ✅ healthy | 3 ms |
-| Porch Light | `192.0.2.118` | WiFi Main Floor | ✅ healthy | 4 ms |
-| Plant Light | `192.0.2.119` | WiFi Main Floor | ✅ healthy | 3 ms |
-| Coffee Maker | `192.0.2.120` | WiFi Main Floor | ✅ healthy | 1 ms |
-| Bathroom LED | `192.0.2.130` | WiFi Upper Floor | ✅ healthy | 2 ms |
-| Thermostat | `192.0.2.131` | WiFi Upper Floor | ✅ healthy | 3 ms |
-| Office Workstation | `192.0.2.132` | LAN Office | ✅ healthy | 3 ms |
-| Automation Server | `192.0.2.64` | LAN Office | ✅ healthy | 2 ms |
-| Network Controller | `192.0.2.151` | LAN Router | ✅ healthy | 5 ms |
-| Bedroom Light 1 | `192.0.2.140` | WiFi Lower Floor | ✅ healthy | 1 ms |
-| Bedroom Light 2 | `192.0.2.141` | WiFi Lower Floor | ✅ healthy | 3 ms |
-| Lower Bathroom Light | `192.0.2.142` | WiFi Lower Floor | ✅ healthy | 5 ms |
-| Media Room Light | `192.0.2.143` | WiFi Lower Floor | ✅ healthy | 3 ms |
-| Laundry Fan | `192.0.2.144` | WiFi Lower Floor | ✅ healthy | 1 ms |
-| Laundry Room Light | `192.0.2.145` | WiFi Lower Floor | ✅ healthy | 1 ms |
-| Storage Room Light | `192.0.2.146` | WiFi Lower Floor | ✅ healthy | 3 ms |
-| Patio Light | `192.0.2.147` | WiFi Lower Floor | ✅ healthy | 3 ms |
-| Patio Outlet | `192.0.2.148` | WiFi Lower Floor | ✅ healthy | 1 ms |
-
----
-
-*Generated by Heimdallur · DB: `~/.local/share/heimdallur/events.db`*
-
-### AP offline (Basement)
-
-# Heimdallur Network Status
-
-**Probed:** 2026-05-31 20:50:19 UTC  |  **Interval:** 30s
-
-## Summary
-
-⚠️  1 issue(s) detected — 32 / 33 devices online
-
-- WiFi Lower Floor WiFi access point offline — 9 devices affected
-
----
-
-## Internet
-
-**Status:** ✅ HEALTHY  |  **Latency (ONT):** 37 ms avg (excellent)  |  **Loss:** 0%
-
-### IP Reachability
-
-| Target | Status | Latency |
-|--------|--------|---------|
-| Cloudflare (1.1.1.1) | ✅ healthy | 24 ms |
-| Google (8.8.8.8) | ✅ healthy | 34 ms |
-| Quad9 (9.9.9.9) | ✅ healthy | 15 ms |
-
-### DNS
-
-| Resolver | Status | Lookup |
-|----------|--------|--------|
-| Cloudflare (cloudflare.com) | ✅ Online | 7 ms |
-| Google (google.com) | ✅ Online | 6 ms |
-| Quad9 (quad9.net) | ✅ Online | 16 ms |
-
-### HTTP
-
-| Endpoint | Status | TTFB | Total |
-|----------|--------|------|-------|
-| Cloudflare | ✅ Online | 68 ms | 85 ms |
-| Google | ✅ Online | 68 ms | 88 ms |
-| Microsoft | ✅ Online | 72 ms | 87 ms |
-
-**Speed test:** ↓ 330 Mbps  |  ping 27 ms  *(0s ago)*
+**Speed test:** ↓ 431 Mbps  |  ping 30 ms  *(0s ago)*
 
 ---
 
@@ -973,7 +613,7 @@ PROBLEMS
 ### Router
 
 **Status:** ✅ HEALTHY  |  **Latency:** 1 ms
-**CPU:** 9%  |  **Memory:** 40%  |  **Uptime:** 3d
+**CPU:** 20%  |  **Memory:** 42%  |  **Uptime:** 3d
 
 ### Groups
 
@@ -985,59 +625,59 @@ PROBLEMS
 
 | Device | IP | Status | Latency |
 |--------|----|--------|---------|
-| Garage Door Controller | `192.0.2.100` | ✅ healthy | 3 ms |
-| Garage Light | `192.0.2.101` | ✅ healthy | 2 ms |
+| Garage Door Controller | `192.0.2.100` | ✅ healthy | 1 ms |
+| Garage Light | `192.0.2.101` | ✅ healthy | 3 ms |
 | Utility Meter | `192.0.2.102` | ✅ healthy | 3 ms |
-| Workbench Plug | `192.0.2.103` | ✅ healthy | 5 ms |
+| Workbench Plug | `192.0.2.103` | ✅ healthy | 4 ms |
 
 #### WiFi Main Floor
 
-**Gateway `192.0.2.21`:** ✅ 5 ms
+**Gateway `192.0.2.21`:** ✅ 3 ms
 
 **Devices:** 11 / 11 online
 
 | Device | IP | Status | Latency |
 |--------|----|--------|---------|
-| Entry Light | `192.0.2.110` | ✅ healthy | 4 ms |
-| Kitchen Ceiling Light | `192.0.2.111` | ✅ healthy | 1 ms |
-| Kitchen Counter Light | `192.0.2.112` | ✅ healthy | 1 ms |
+| Entry Light | `192.0.2.110` | ✅ healthy | 2 ms |
+| Kitchen Ceiling Light | `192.0.2.111` | ✅ healthy | 4 ms |
+| Kitchen Counter Light | `192.0.2.112` | ✅ healthy | 2 ms |
 | Dining Room Light | `192.0.2.113` | ✅ healthy | 3 ms |
-| Living Room Light 1 | `192.0.2.114` | ✅ healthy | 1 ms |
-| Living Room Light 2 | `192.0.2.115` | ✅ healthy | 1 ms |
-| Living Room Light 3 | `192.0.2.116` | ✅ healthy | 1 ms |
-| Hallway Light | `192.0.2.117` | ✅ healthy | 2 ms |
-| Porch Light | `192.0.2.118` | ✅ healthy | 2 ms |
-| Plant Light | `192.0.2.119` | ✅ healthy | 2 ms |
-| Coffee Maker | `192.0.2.120` | ✅ healthy | 3 ms |
+| Living Room Light 1 | `192.0.2.114` | ✅ healthy | 4 ms |
+| Living Room Light 2 | `192.0.2.115` | ✅ healthy | 4 ms |
+| Living Room Light 3 | `192.0.2.116` | ✅ healthy | 4 ms |
+| Hallway Light | `192.0.2.117` | ✅ healthy | 3 ms |
+| Porch Light | `192.0.2.118` | ✅ healthy | 3 ms |
+| Plant Light | `192.0.2.119` | ✅ healthy | 3 ms |
+| Coffee Maker | `192.0.2.120` | ✅ healthy | 4 ms |
 
 #### WiFi Upper Floor
 
-**Gateway `192.0.2.22`:** ✅ 2 ms
+**Gateway `192.0.2.22`:** ✅ 3 ms
 
 **Devices:** 2 / 2 online
 
 | Device | IP | Status | Latency |
 |--------|----|--------|---------|
 | Bathroom LED | `192.0.2.130` | ✅ healthy | 4 ms |
-| Thermostat | `192.0.2.131` | ✅ healthy | 5 ms |
+| Thermostat | `192.0.2.131` | ✅ healthy | 3 ms |
 
 #### WiFi Lower Floor
 
-**Gateway `192.0.2.23`:** ❌ —
+**Gateway `192.0.2.23`:** ✅ 1 ms
 
 **Devices:** 9 / 9 online
 
 | Device | IP | Status | Latency |
 |--------|----|--------|---------|
-| Bedroom Light 1 | `192.0.2.140` | ❓ unknown (gateway down) | — |
-| Bedroom Light 2 | `192.0.2.141` | ❓ unknown (gateway down) | — |
-| Lower Bathroom Light | `192.0.2.142` | ❓ unknown (gateway down) | — |
-| Media Room Light | `192.0.2.143` | ❓ unknown (gateway down) | — |
-| Laundry Fan | `192.0.2.144` | ❓ unknown (gateway down) | — |
-| Laundry Room Light | `192.0.2.145` | ❓ unknown (gateway down) | — |
-| Storage Room Light | `192.0.2.146` | ❓ unknown (gateway down) | — |
-| Patio Light | `192.0.2.147` | ❓ unknown (gateway down) | — |
-| Patio Outlet | `192.0.2.148` | ❓ unknown (gateway down) | — |
+| Bedroom Light 1 | `192.0.2.140` | ✅ healthy | 4 ms |
+| Bedroom Light 2 | `192.0.2.141` | ✅ healthy | 4 ms |
+| Lower Bathroom Light | `192.0.2.142` | ✅ healthy | 2 ms |
+| Media Room Light | `192.0.2.143` | ✅ healthy | 2 ms |
+| Laundry Fan | `192.0.2.144` | ✅ healthy | 4 ms |
+| Laundry Room Light | `192.0.2.145` | ✅ healthy | 3 ms |
+| Storage Room Light | `192.0.2.146` | ✅ healthy | 3 ms |
+| Patio Light | `192.0.2.147` | ✅ healthy | 4 ms |
+| Patio Outlet | `192.0.2.148` | ✅ healthy | 2 ms |
 
 #### LAN Office
 
@@ -1058,7 +698,7 @@ PROBLEMS
 
 | Device | IP | Status | Latency |
 |--------|----|--------|---------|
-| Network Controller | `192.0.2.151` | ✅ healthy | 4 ms |
+| Network Controller | `192.0.2.151` | ✅ healthy | 2 ms |
 
 
 ---
@@ -1067,85 +707,262 @@ PROBLEMS
 
 | Device | IP | Group | Status | Latency |
 |--------|----|-------|--------|---------|
-| Garage Door Controller | `192.0.2.100` | WiFi Garage | ✅ healthy | 3 ms |
-| Garage Light | `192.0.2.101` | WiFi Garage | ✅ healthy | 2 ms |
+| Garage Door Controller | `192.0.2.100` | WiFi Garage | ✅ healthy | 1 ms |
+| Garage Light | `192.0.2.101` | WiFi Garage | ✅ healthy | 3 ms |
 | Utility Meter | `192.0.2.102` | WiFi Garage | ✅ healthy | 3 ms |
-| Workbench Plug | `192.0.2.103` | WiFi Garage | ✅ healthy | 5 ms |
-| Entry Light | `192.0.2.110` | WiFi Main Floor | ✅ healthy | 4 ms |
-| Kitchen Ceiling Light | `192.0.2.111` | WiFi Main Floor | ✅ healthy | 1 ms |
-| Kitchen Counter Light | `192.0.2.112` | WiFi Main Floor | ✅ healthy | 1 ms |
+| Workbench Plug | `192.0.2.103` | WiFi Garage | ✅ healthy | 4 ms |
+| Entry Light | `192.0.2.110` | WiFi Main Floor | ✅ healthy | 2 ms |
+| Kitchen Ceiling Light | `192.0.2.111` | WiFi Main Floor | ✅ healthy | 4 ms |
+| Kitchen Counter Light | `192.0.2.112` | WiFi Main Floor | ✅ healthy | 2 ms |
 | Dining Room Light | `192.0.2.113` | WiFi Main Floor | ✅ healthy | 3 ms |
-| Living Room Light 1 | `192.0.2.114` | WiFi Main Floor | ✅ healthy | 1 ms |
-| Living Room Light 2 | `192.0.2.115` | WiFi Main Floor | ✅ healthy | 1 ms |
-| Living Room Light 3 | `192.0.2.116` | WiFi Main Floor | ✅ healthy | 1 ms |
-| Hallway Light | `192.0.2.117` | WiFi Main Floor | ✅ healthy | 2 ms |
-| Porch Light | `192.0.2.118` | WiFi Main Floor | ✅ healthy | 2 ms |
-| Plant Light | `192.0.2.119` | WiFi Main Floor | ✅ healthy | 2 ms |
-| Coffee Maker | `192.0.2.120` | WiFi Main Floor | ✅ healthy | 3 ms |
+| Living Room Light 1 | `192.0.2.114` | WiFi Main Floor | ✅ healthy | 4 ms |
+| Living Room Light 2 | `192.0.2.115` | WiFi Main Floor | ✅ healthy | 4 ms |
+| Living Room Light 3 | `192.0.2.116` | WiFi Main Floor | ✅ healthy | 4 ms |
+| Hallway Light | `192.0.2.117` | WiFi Main Floor | ✅ healthy | 3 ms |
+| Porch Light | `192.0.2.118` | WiFi Main Floor | ✅ healthy | 3 ms |
+| Plant Light | `192.0.2.119` | WiFi Main Floor | ✅ healthy | 3 ms |
+| Coffee Maker | `192.0.2.120` | WiFi Main Floor | ✅ healthy | 4 ms |
 | Bathroom LED | `192.0.2.130` | WiFi Upper Floor | ✅ healthy | 4 ms |
-| Thermostat | `192.0.2.131` | WiFi Upper Floor | ✅ healthy | 5 ms |
+| Thermostat | `192.0.2.131` | WiFi Upper Floor | ✅ healthy | 3 ms |
 | Office Workstation | `192.0.2.132` | LAN Office | ✅ healthy | 4 ms |
 | Automation Server | `192.0.2.64` | LAN Office | ✅ healthy | 2 ms |
-| Network Controller | `192.0.2.151` | LAN Router | ✅ healthy | 4 ms |
-| Bedroom Light 1 | `192.0.2.140` | WiFi Lower Floor | ❓ unknown | — |
-| Bedroom Light 2 | `192.0.2.141` | WiFi Lower Floor | ❓ unknown | — |
-| Lower Bathroom Light | `192.0.2.142` | WiFi Lower Floor | ❓ unknown | — |
-| Media Room Light | `192.0.2.143` | WiFi Lower Floor | ❓ unknown | — |
-| Laundry Fan | `192.0.2.144` | WiFi Lower Floor | ❓ unknown | — |
-| Laundry Room Light | `192.0.2.145` | WiFi Lower Floor | ❓ unknown | — |
-| Storage Room Light | `192.0.2.146` | WiFi Lower Floor | ❓ unknown | — |
-| Patio Light | `192.0.2.147` | WiFi Lower Floor | ❓ unknown | — |
-| Patio Outlet | `192.0.2.148` | WiFi Lower Floor | ❓ unknown | — |
+| Network Controller | `192.0.2.151` | LAN Router | ✅ healthy | 2 ms |
+| Bedroom Light 1 | `192.0.2.140` | WiFi Lower Floor | ✅ healthy | 4 ms |
+| Bedroom Light 2 | `192.0.2.141` | WiFi Lower Floor | ✅ healthy | 4 ms |
+| Lower Bathroom Light | `192.0.2.142` | WiFi Lower Floor | ✅ healthy | 2 ms |
+| Media Room Light | `192.0.2.143` | WiFi Lower Floor | ✅ healthy | 2 ms |
+| Laundry Fan | `192.0.2.144` | WiFi Lower Floor | ✅ healthy | 4 ms |
+| Laundry Room Light | `192.0.2.145` | WiFi Lower Floor | ✅ healthy | 3 ms |
+| Storage Room Light | `192.0.2.146` | WiFi Lower Floor | ✅ healthy | 3 ms |
+| Patio Light | `192.0.2.147` | WiFi Lower Floor | ✅ healthy | 4 ms |
+| Patio Outlet | `192.0.2.148` | WiFi Lower Floor | ✅ healthy | 2 ms |
 
 ---
 
 *Generated by Heimdallur · DB: `~/.local/share/heimdallur/events.db`*
 
-### Multiple issues
+### Router offline
 
 # Heimdallur Network Status
 
-**Probed:** 2026-05-31 20:50:19 UTC  |  **Interval:** 30s
+**Probed:** 2026-12-24 10:30:01 UTC  |  **Interval:** 30s
 
 ## Summary
 
-⚠️  3 issue(s) detected — 30 / 33 devices online
+⚠️  1 issue(s) detected — 33 / 33 devices online
 
-- WiFi Garage WiFi access point offline — 4 devices affected
-- WiFi Lower Floor WiFi access point offline — 9 devices affected
-- Coffee Maker unreachable
+- Router offline — home network affected
 
 ---
 
 ## Internet
 
-**Status:** ✅ HEALTHY  |  **Latency (ONT):** 43 ms avg (excellent)  |  **Loss:** 0%
+**Status:** ✅ HEALTHY  |  **Latency (ONT):** 29 ms avg (excellent)  |  **Loss:** 0%
 
 ### IP Reachability
 
 | Target | Status | Latency |
 |--------|--------|---------|
-| Cloudflare (1.1.1.1) | ✅ healthy | 27 ms |
-| Google (8.8.8.8) | ✅ healthy | 30 ms |
-| Quad9 (9.9.9.9) | ✅ healthy | 21 ms |
+| Cloudflare (1.1.1.1) | ✅ healthy | 22 ms |
+| Google (8.8.8.8) | ✅ healthy | 29 ms |
+| Quad9 (9.9.9.9) | ✅ healthy | 24 ms |
 
 ### DNS
 
 | Resolver | Status | Lookup |
 |----------|--------|--------|
-| Cloudflare (cloudflare.com) | ✅ Online | 9 ms |
-| Google (google.com) | ✅ Online | 4 ms |
+| Cloudflare (cloudflare.com) | ✅ Online | 12 ms |
+| Google (google.com) | ✅ Online | 18 ms |
 | Quad9 (quad9.net) | ✅ Online | 16 ms |
 
 ### HTTP
 
 | Endpoint | Status | TTFB | Total |
 |----------|--------|------|-------|
-| Cloudflare | ✅ Online | 54 ms | 65 ms |
-| Google | ✅ Online | 55 ms | 62 ms |
-| Microsoft | ✅ Online | 44 ms | 61 ms |
+| Cloudflare | ✅ Online | 52 ms | 60 ms |
+| Google | ✅ Online | 66 ms | 90 ms |
+| Microsoft | ✅ Online | 61 ms | 81 ms |
 
-**Speed test:** ↓ 237 Mbps  |  ping 35 ms  *(0s ago)*
+**Speed test:** ↓ 274 Mbps  |  ping 31 ms  *(0s ago)*
+
+---
+
+## Home Network
+
+### Router
+
+**Status:** ❌ UNREACHABLE  |  **Latency:** —
+**CPU:** 18%  |  **Memory:** 39%  |  **Uptime:** 3d
+
+### Groups
+
+#### WiFi Garage
+
+**Gateway `192.0.2.25`:** ✅ 4 ms
+
+**Devices:** 4 / 4 online
+
+| Device | IP | Status | Latency |
+|--------|----|--------|---------|
+| Garage Door Controller | `192.0.2.100` | ✅ healthy | 1 ms |
+| Garage Light | `192.0.2.101` | ✅ healthy | 4 ms |
+| Utility Meter | `192.0.2.102` | ✅ healthy | 2 ms |
+| Workbench Plug | `192.0.2.103` | ✅ healthy | 2 ms |
+
+#### WiFi Main Floor
+
+**Gateway `192.0.2.21`:** ✅ 3 ms
+
+**Devices:** 11 / 11 online
+
+| Device | IP | Status | Latency |
+|--------|----|--------|---------|
+| Entry Light | `192.0.2.110` | ✅ healthy | 2 ms |
+| Kitchen Ceiling Light | `192.0.2.111` | ✅ healthy | 2 ms |
+| Kitchen Counter Light | `192.0.2.112` | ✅ healthy | 3 ms |
+| Dining Room Light | `192.0.2.113` | ✅ healthy | 4 ms |
+| Living Room Light 1 | `192.0.2.114` | ✅ healthy | 3 ms |
+| Living Room Light 2 | `192.0.2.115` | ✅ healthy | 4 ms |
+| Living Room Light 3 | `192.0.2.116` | ✅ healthy | 3 ms |
+| Hallway Light | `192.0.2.117` | ✅ healthy | 4 ms |
+| Porch Light | `192.0.2.118` | ✅ healthy | 4 ms |
+| Plant Light | `192.0.2.119` | ✅ healthy | 5 ms |
+| Coffee Maker | `192.0.2.120` | ✅ healthy | 1 ms |
+
+#### WiFi Upper Floor
+
+**Gateway `192.0.2.22`:** ✅ 5 ms
+
+**Devices:** 2 / 2 online
+
+| Device | IP | Status | Latency |
+|--------|----|--------|---------|
+| Bathroom LED | `192.0.2.130` | ✅ healthy | 4 ms |
+| Thermostat | `192.0.2.131` | ✅ healthy | 4 ms |
+
+#### WiFi Lower Floor
+
+**Gateway `192.0.2.23`:** ✅ 1 ms
+
+**Devices:** 9 / 9 online
+
+| Device | IP | Status | Latency |
+|--------|----|--------|---------|
+| Bedroom Light 1 | `192.0.2.140` | ✅ healthy | 2 ms |
+| Bedroom Light 2 | `192.0.2.141` | ✅ healthy | 2 ms |
+| Lower Bathroom Light | `192.0.2.142` | ✅ healthy | 4 ms |
+| Media Room Light | `192.0.2.143` | ✅ healthy | 4 ms |
+| Laundry Fan | `192.0.2.144` | ✅ healthy | 2 ms |
+| Laundry Room Light | `192.0.2.145` | ✅ healthy | 2 ms |
+| Storage Room Light | `192.0.2.146` | ✅ healthy | 2 ms |
+| Patio Light | `192.0.2.147` | ✅ healthy | 2 ms |
+| Patio Outlet | `192.0.2.148` | ✅ healthy | 2 ms |
+
+#### LAN Office
+
+**Devices:** 2 / 2 online
+
+| Device | IP | Status | Latency |
+|--------|----|--------|---------|
+| Office Workstation | `192.0.2.132` | ✅ healthy | 3 ms |
+| Automation Server | `192.0.2.64` | ✅ healthy | 2 ms |
+
+#### LAN Media
+
+**Devices:** 0 / 0 online
+
+#### LAN Router
+
+**Devices:** 1 / 1 online
+
+| Device | IP | Status | Latency |
+|--------|----|--------|---------|
+| Network Controller | `192.0.2.151` | ✅ healthy | 1 ms |
+
+
+---
+
+## All Devices
+
+| Device | IP | Group | Status | Latency |
+|--------|----|-------|--------|---------|
+| Garage Door Controller | `192.0.2.100` | WiFi Garage | ✅ healthy | 1 ms |
+| Garage Light | `192.0.2.101` | WiFi Garage | ✅ healthy | 4 ms |
+| Utility Meter | `192.0.2.102` | WiFi Garage | ✅ healthy | 2 ms |
+| Workbench Plug | `192.0.2.103` | WiFi Garage | ✅ healthy | 2 ms |
+| Entry Light | `192.0.2.110` | WiFi Main Floor | ✅ healthy | 2 ms |
+| Kitchen Ceiling Light | `192.0.2.111` | WiFi Main Floor | ✅ healthy | 2 ms |
+| Kitchen Counter Light | `192.0.2.112` | WiFi Main Floor | ✅ healthy | 3 ms |
+| Dining Room Light | `192.0.2.113` | WiFi Main Floor | ✅ healthy | 4 ms |
+| Living Room Light 1 | `192.0.2.114` | WiFi Main Floor | ✅ healthy | 3 ms |
+| Living Room Light 2 | `192.0.2.115` | WiFi Main Floor | ✅ healthy | 4 ms |
+| Living Room Light 3 | `192.0.2.116` | WiFi Main Floor | ✅ healthy | 3 ms |
+| Hallway Light | `192.0.2.117` | WiFi Main Floor | ✅ healthy | 4 ms |
+| Porch Light | `192.0.2.118` | WiFi Main Floor | ✅ healthy | 4 ms |
+| Plant Light | `192.0.2.119` | WiFi Main Floor | ✅ healthy | 5 ms |
+| Coffee Maker | `192.0.2.120` | WiFi Main Floor | ✅ healthy | 1 ms |
+| Bathroom LED | `192.0.2.130` | WiFi Upper Floor | ✅ healthy | 4 ms |
+| Thermostat | `192.0.2.131` | WiFi Upper Floor | ✅ healthy | 4 ms |
+| Office Workstation | `192.0.2.132` | LAN Office | ✅ healthy | 3 ms |
+| Automation Server | `192.0.2.64` | LAN Office | ✅ healthy | 2 ms |
+| Network Controller | `192.0.2.151` | LAN Router | ✅ healthy | 1 ms |
+| Bedroom Light 1 | `192.0.2.140` | WiFi Lower Floor | ✅ healthy | 2 ms |
+| Bedroom Light 2 | `192.0.2.141` | WiFi Lower Floor | ✅ healthy | 2 ms |
+| Lower Bathroom Light | `192.0.2.142` | WiFi Lower Floor | ✅ healthy | 4 ms |
+| Media Room Light | `192.0.2.143` | WiFi Lower Floor | ✅ healthy | 4 ms |
+| Laundry Fan | `192.0.2.144` | WiFi Lower Floor | ✅ healthy | 2 ms |
+| Laundry Room Light | `192.0.2.145` | WiFi Lower Floor | ✅ healthy | 2 ms |
+| Storage Room Light | `192.0.2.146` | WiFi Lower Floor | ✅ healthy | 2 ms |
+| Patio Light | `192.0.2.147` | WiFi Lower Floor | ✅ healthy | 2 ms |
+| Patio Outlet | `192.0.2.148` | WiFi Lower Floor | ✅ healthy | 2 ms |
+
+---
+
+*Generated by Heimdallur · DB: `~/.local/share/heimdallur/events.db`*
+
+### AP offline (Basement)
+
+# Heimdallur Network Status
+
+**Probed:** 2026-12-24 10:30:01 UTC  |  **Interval:** 30s
+
+## Summary
+
+⚠️  1 issue(s) detected — 32 / 33 devices online
+
+- WiFi Lower Floor WiFi access point offline — 9 devices affected
+
+---
+
+## Internet
+
+**Status:** ✅ HEALTHY  |  **Latency (ONT):** 28 ms avg (excellent)  |  **Loss:** 0%
+
+### IP Reachability
+
+| Target | Status | Latency |
+|--------|--------|---------|
+| Cloudflare (1.1.1.1) | ✅ healthy | 26 ms |
+| Google (8.8.8.8) | ✅ healthy | 20 ms |
+| Quad9 (9.9.9.9) | ✅ healthy | 12 ms |
+
+### DNS
+
+| Resolver | Status | Lookup |
+|----------|--------|--------|
+| Cloudflare (cloudflare.com) | ✅ Online | 5 ms |
+| Google (google.com) | ✅ Online | 9 ms |
+| Quad9 (quad9.net) | ✅ Online | 14 ms |
+
+### HTTP
+
+| Endpoint | Status | TTFB | Total |
+|----------|--------|------|-------|
+| Cloudflare | ✅ Online | 53 ms | 59 ms |
+| Google | ✅ Online | 68 ms | 86 ms |
+| Microsoft | ✅ Online | 79 ms | 88 ms |
+
+**Speed test:** ↓ 377 Mbps  |  ping 20 ms  *(0s ago)*
 
 ---
 
@@ -1154,53 +971,53 @@ PROBLEMS
 ### Router
 
 **Status:** ✅ HEALTHY  |  **Latency:** 2 ms
-**CPU:** 7%  |  **Memory:** 51%  |  **Uptime:** 3d
+**CPU:** 11%  |  **Memory:** 46%  |  **Uptime:** 3d
 
 ### Groups
 
 #### WiFi Garage
 
-**Gateway `192.0.2.25`:** ❌ 174 ms
+**Gateway `192.0.2.25`:** ✅ 3 ms
 
 **Devices:** 4 / 4 online
 
 | Device | IP | Status | Latency |
 |--------|----|--------|---------|
-| Garage Door Controller | `192.0.2.100` | ❓ unknown (gateway down) | — |
-| Garage Light | `192.0.2.101` | ❓ unknown (gateway down) | — |
-| Utility Meter | `192.0.2.102` | ❓ unknown (gateway down) | — |
-| Workbench Plug | `192.0.2.103` | ❓ unknown (gateway down) | — |
+| Garage Door Controller | `192.0.2.100` | ✅ healthy | 1 ms |
+| Garage Light | `192.0.2.101` | ✅ healthy | 2 ms |
+| Utility Meter | `192.0.2.102` | ✅ healthy | 5 ms |
+| Workbench Plug | `192.0.2.103` | ✅ healthy | 5 ms |
 
 #### WiFi Main Floor
 
-**Gateway `192.0.2.21`:** ✅ 1 ms
+**Gateway `192.0.2.21`:** ✅ 4 ms
 
-**Devices:** 10 / 11 online
+**Devices:** 11 / 11 online
 
 | Device | IP | Status | Latency |
 |--------|----|--------|---------|
-| Entry Light | `192.0.2.110` | ✅ healthy | 3 ms |
-| Kitchen Ceiling Light | `192.0.2.111` | ✅ healthy | 4 ms |
-| Kitchen Counter Light | `192.0.2.112` | ✅ healthy | 5 ms |
-| Dining Room Light | `192.0.2.113` | ✅ healthy | 5 ms |
-| Living Room Light 1 | `192.0.2.114` | ✅ healthy | 2 ms |
+| Entry Light | `192.0.2.110` | ✅ healthy | 1 ms |
+| Kitchen Ceiling Light | `192.0.2.111` | ✅ healthy | 2 ms |
+| Kitchen Counter Light | `192.0.2.112` | ✅ healthy | 2 ms |
+| Dining Room Light | `192.0.2.113` | ✅ healthy | 4 ms |
+| Living Room Light 1 | `192.0.2.114` | ✅ healthy | 4 ms |
 | Living Room Light 2 | `192.0.2.115` | ✅ healthy | 3 ms |
-| Living Room Light 3 | `192.0.2.116` | ✅ healthy | 5 ms |
-| Hallway Light | `192.0.2.117` | ✅ healthy | 4 ms |
-| Porch Light | `192.0.2.118` | ✅ healthy | 4 ms |
-| Plant Light | `192.0.2.119` | ✅ healthy | 5 ms |
-| Coffee Maker | `192.0.2.120` | ❌ unreachable | — |
+| Living Room Light 3 | `192.0.2.116` | ✅ healthy | 2 ms |
+| Hallway Light | `192.0.2.117` | ✅ healthy | 2 ms |
+| Porch Light | `192.0.2.118` | ✅ healthy | 3 ms |
+| Plant Light | `192.0.2.119` | ✅ healthy | 1 ms |
+| Coffee Maker | `192.0.2.120` | ✅ healthy | 2 ms |
 
 #### WiFi Upper Floor
 
-**Gateway `192.0.2.22`:** ✅ 2 ms
+**Gateway `192.0.2.22`:** ✅ 4 ms
 
 **Devices:** 2 / 2 online
 
 | Device | IP | Status | Latency |
 |--------|----|--------|---------|
-| Bathroom LED | `192.0.2.130` | ✅ healthy | 4 ms |
-| Thermostat | `192.0.2.131` | ✅ healthy | 2 ms |
+| Bathroom LED | `192.0.2.130` | ✅ healthy | 1 ms |
+| Thermostat | `192.0.2.131` | ✅ healthy | 4 ms |
 
 #### WiFi Lower Floor
 
@@ -1227,7 +1044,7 @@ PROBLEMS
 | Device | IP | Status | Latency |
 |--------|----|--------|---------|
 | Office Workstation | `192.0.2.132` | ✅ healthy | 3 ms |
-| Automation Server | `192.0.2.64` | ✅ healthy | 2 ms |
+| Automation Server | `192.0.2.64` | ✅ healthy | 3 ms |
 
 #### LAN Media
 
@@ -1248,25 +1065,204 @@ PROBLEMS
 
 | Device | IP | Group | Status | Latency |
 |--------|----|-------|--------|---------|
-| Garage Door Controller | `192.0.2.100` | WiFi Garage | ❓ unknown | — |
-| Garage Light | `192.0.2.101` | WiFi Garage | ❓ unknown | — |
-| Utility Meter | `192.0.2.102` | WiFi Garage | ❓ unknown | — |
-| Workbench Plug | `192.0.2.103` | WiFi Garage | ❓ unknown | — |
-| Entry Light | `192.0.2.110` | WiFi Main Floor | ✅ healthy | 3 ms |
-| Kitchen Ceiling Light | `192.0.2.111` | WiFi Main Floor | ✅ healthy | 4 ms |
-| Kitchen Counter Light | `192.0.2.112` | WiFi Main Floor | ✅ healthy | 5 ms |
-| Dining Room Light | `192.0.2.113` | WiFi Main Floor | ✅ healthy | 5 ms |
-| Living Room Light 1 | `192.0.2.114` | WiFi Main Floor | ✅ healthy | 2 ms |
+| Garage Door Controller | `192.0.2.100` | WiFi Garage | ✅ healthy | 1 ms |
+| Garage Light | `192.0.2.101` | WiFi Garage | ✅ healthy | 2 ms |
+| Utility Meter | `192.0.2.102` | WiFi Garage | ✅ healthy | 5 ms |
+| Workbench Plug | `192.0.2.103` | WiFi Garage | ✅ healthy | 5 ms |
+| Entry Light | `192.0.2.110` | WiFi Main Floor | ✅ healthy | 1 ms |
+| Kitchen Ceiling Light | `192.0.2.111` | WiFi Main Floor | ✅ healthy | 2 ms |
+| Kitchen Counter Light | `192.0.2.112` | WiFi Main Floor | ✅ healthy | 2 ms |
+| Dining Room Light | `192.0.2.113` | WiFi Main Floor | ✅ healthy | 4 ms |
+| Living Room Light 1 | `192.0.2.114` | WiFi Main Floor | ✅ healthy | 4 ms |
 | Living Room Light 2 | `192.0.2.115` | WiFi Main Floor | ✅ healthy | 3 ms |
-| Living Room Light 3 | `192.0.2.116` | WiFi Main Floor | ✅ healthy | 5 ms |
-| Hallway Light | `192.0.2.117` | WiFi Main Floor | ✅ healthy | 4 ms |
-| Porch Light | `192.0.2.118` | WiFi Main Floor | ✅ healthy | 4 ms |
-| Plant Light | `192.0.2.119` | WiFi Main Floor | ✅ healthy | 5 ms |
-| Coffee Maker | `192.0.2.120` | WiFi Main Floor | ❌ unreachable | — |
-| Bathroom LED | `192.0.2.130` | WiFi Upper Floor | ✅ healthy | 4 ms |
-| Thermostat | `192.0.2.131` | WiFi Upper Floor | ✅ healthy | 2 ms |
+| Living Room Light 3 | `192.0.2.116` | WiFi Main Floor | ✅ healthy | 2 ms |
+| Hallway Light | `192.0.2.117` | WiFi Main Floor | ✅ healthy | 2 ms |
+| Porch Light | `192.0.2.118` | WiFi Main Floor | ✅ healthy | 3 ms |
+| Plant Light | `192.0.2.119` | WiFi Main Floor | ✅ healthy | 1 ms |
+| Coffee Maker | `192.0.2.120` | WiFi Main Floor | ✅ healthy | 2 ms |
+| Bathroom LED | `192.0.2.130` | WiFi Upper Floor | ✅ healthy | 1 ms |
+| Thermostat | `192.0.2.131` | WiFi Upper Floor | ✅ healthy | 4 ms |
 | Office Workstation | `192.0.2.132` | LAN Office | ✅ healthy | 3 ms |
-| Automation Server | `192.0.2.64` | LAN Office | ✅ healthy | 2 ms |
+| Automation Server | `192.0.2.64` | LAN Office | ✅ healthy | 3 ms |
+| Network Controller | `192.0.2.151` | LAN Router | ✅ healthy | 4 ms |
+| Bedroom Light 1 | `192.0.2.140` | WiFi Lower Floor | ❓ unknown | — |
+| Bedroom Light 2 | `192.0.2.141` | WiFi Lower Floor | ❓ unknown | — |
+| Lower Bathroom Light | `192.0.2.142` | WiFi Lower Floor | ❓ unknown | — |
+| Media Room Light | `192.0.2.143` | WiFi Lower Floor | ❓ unknown | — |
+| Laundry Fan | `192.0.2.144` | WiFi Lower Floor | ❓ unknown | — |
+| Laundry Room Light | `192.0.2.145` | WiFi Lower Floor | ❓ unknown | — |
+| Storage Room Light | `192.0.2.146` | WiFi Lower Floor | ❓ unknown | — |
+| Patio Light | `192.0.2.147` | WiFi Lower Floor | ❓ unknown | — |
+| Patio Outlet | `192.0.2.148` | WiFi Lower Floor | ❓ unknown | — |
+
+---
+
+*Generated by Heimdallur · DB: `~/.local/share/heimdallur/events.db`*
+
+### Multiple issues
+
+# Heimdallur Network Status
+
+**Probed:** 2026-12-24 10:30:01 UTC  |  **Interval:** 30s
+
+## Summary
+
+⚠️  1 issue(s) detected — 32 / 33 devices online
+
+- WiFi Lower Floor WiFi access point offline — 9 devices affected
+
+---
+
+## Internet
+
+**Status:** ✅ HEALTHY  |  **Latency (ONT):** 47 ms avg (excellent)  |  **Loss:** 0%
+
+### IP Reachability
+
+| Target | Status | Latency |
+|--------|--------|---------|
+| Cloudflare (1.1.1.1) | ✅ healthy | 22 ms |
+| Google (8.8.8.8) | ✅ healthy | 17 ms |
+| Quad9 (9.9.9.9) | ✅ healthy | 25 ms |
+
+### DNS
+
+| Resolver | Status | Lookup |
+|----------|--------|--------|
+| Cloudflare (cloudflare.com) | ✅ Online | 2 ms |
+| Google (google.com) | ✅ Online | 8 ms |
+| Quad9 (quad9.net) | ✅ Online | 15 ms |
+
+### HTTP
+
+| Endpoint | Status | TTFB | Total |
+|----------|--------|------|-------|
+| Cloudflare | ✅ Online | 75 ms | 91 ms |
+| Google | ✅ Online | 54 ms | 67 ms |
+| Microsoft | ✅ Online | 74 ms | 83 ms |
+
+**Speed test:** ↓ 247 Mbps  |  ping 17 ms  *(0s ago)*
+
+---
+
+## Home Network
+
+### Router
+
+**Status:** ✅ HEALTHY  |  **Latency:** 2 ms
+**CPU:** 4%  |  **Memory:** 37%  |  **Uptime:** 3d
+
+### Groups
+
+#### WiFi Garage
+
+**Gateway `192.0.2.25`:** ⚠️ 91 ms
+
+**Devices:** 4 / 4 online
+
+| Device | IP | Status | Latency |
+|--------|----|--------|---------|
+| Garage Door Controller | `192.0.2.100` | ✅ healthy | 4 ms |
+| Garage Light | `192.0.2.101` | ✅ healthy | 4 ms |
+| Utility Meter | `192.0.2.102` | ✅ healthy | 2 ms |
+| Workbench Plug | `192.0.2.103` | ✅ healthy | 5 ms |
+
+#### WiFi Main Floor
+
+**Gateway `192.0.2.21`:** ✅ 3 ms
+
+**Devices:** 11 / 11 online
+
+| Device | IP | Status | Latency |
+|--------|----|--------|---------|
+| Entry Light | `192.0.2.110` | ✅ healthy | 4 ms |
+| Kitchen Ceiling Light | `192.0.2.111` | ✅ healthy | 3 ms |
+| Kitchen Counter Light | `192.0.2.112` | ✅ healthy | 1 ms |
+| Dining Room Light | `192.0.2.113` | ✅ healthy | 4 ms |
+| Living Room Light 1 | `192.0.2.114` | ✅ healthy | 1 ms |
+| Living Room Light 2 | `192.0.2.115` | ✅ healthy | 1 ms |
+| Living Room Light 3 | `192.0.2.116` | ✅ healthy | 4 ms |
+| Hallway Light | `192.0.2.117` | ✅ healthy | 3 ms |
+| Porch Light | `192.0.2.118` | ✅ healthy | 4 ms |
+| Plant Light | `192.0.2.119` | ✅ healthy | 1 ms |
+| Coffee Maker | `192.0.2.120` | ✅ healthy | 3 ms |
+
+#### WiFi Upper Floor
+
+**Gateway `192.0.2.22`:** ✅ 3 ms
+
+**Devices:** 2 / 2 online
+
+| Device | IP | Status | Latency |
+|--------|----|--------|---------|
+| Bathroom LED | `192.0.2.130` | ✅ healthy | 3 ms |
+| Thermostat | `192.0.2.131` | ✅ healthy | 3 ms |
+
+#### WiFi Lower Floor
+
+**Gateway `192.0.2.23`:** ❌ —
+
+**Devices:** 9 / 9 online
+
+| Device | IP | Status | Latency |
+|--------|----|--------|---------|
+| Bedroom Light 1 | `192.0.2.140` | ❓ unknown (gateway down) | — |
+| Bedroom Light 2 | `192.0.2.141` | ❓ unknown (gateway down) | — |
+| Lower Bathroom Light | `192.0.2.142` | ❓ unknown (gateway down) | — |
+| Media Room Light | `192.0.2.143` | ❓ unknown (gateway down) | — |
+| Laundry Fan | `192.0.2.144` | ❓ unknown (gateway down) | — |
+| Laundry Room Light | `192.0.2.145` | ❓ unknown (gateway down) | — |
+| Storage Room Light | `192.0.2.146` | ❓ unknown (gateway down) | — |
+| Patio Light | `192.0.2.147` | ❓ unknown (gateway down) | — |
+| Patio Outlet | `192.0.2.148` | ❓ unknown (gateway down) | — |
+
+#### LAN Office
+
+**Devices:** 2 / 2 online
+
+| Device | IP | Status | Latency |
+|--------|----|--------|---------|
+| Office Workstation | `192.0.2.132` | ✅ healthy | 1 ms |
+| Automation Server | `192.0.2.64` | ✅ healthy | 3 ms |
+
+#### LAN Media
+
+**Devices:** 0 / 0 online
+
+#### LAN Router
+
+**Devices:** 1 / 1 online
+
+| Device | IP | Status | Latency |
+|--------|----|--------|---------|
+| Network Controller | `192.0.2.151` | ✅ healthy | 4 ms |
+
+
+---
+
+## All Devices
+
+| Device | IP | Group | Status | Latency |
+|--------|----|-------|--------|---------|
+| Garage Door Controller | `192.0.2.100` | WiFi Garage | ✅ healthy | 4 ms |
+| Garage Light | `192.0.2.101` | WiFi Garage | ✅ healthy | 4 ms |
+| Utility Meter | `192.0.2.102` | WiFi Garage | ✅ healthy | 2 ms |
+| Workbench Plug | `192.0.2.103` | WiFi Garage | ✅ healthy | 5 ms |
+| Entry Light | `192.0.2.110` | WiFi Main Floor | ✅ healthy | 4 ms |
+| Kitchen Ceiling Light | `192.0.2.111` | WiFi Main Floor | ✅ healthy | 3 ms |
+| Kitchen Counter Light | `192.0.2.112` | WiFi Main Floor | ✅ healthy | 1 ms |
+| Dining Room Light | `192.0.2.113` | WiFi Main Floor | ✅ healthy | 4 ms |
+| Living Room Light 1 | `192.0.2.114` | WiFi Main Floor | ✅ healthy | 1 ms |
+| Living Room Light 2 | `192.0.2.115` | WiFi Main Floor | ✅ healthy | 1 ms |
+| Living Room Light 3 | `192.0.2.116` | WiFi Main Floor | ✅ healthy | 4 ms |
+| Hallway Light | `192.0.2.117` | WiFi Main Floor | ✅ healthy | 3 ms |
+| Porch Light | `192.0.2.118` | WiFi Main Floor | ✅ healthy | 4 ms |
+| Plant Light | `192.0.2.119` | WiFi Main Floor | ✅ healthy | 1 ms |
+| Coffee Maker | `192.0.2.120` | WiFi Main Floor | ✅ healthy | 3 ms |
+| Bathroom LED | `192.0.2.130` | WiFi Upper Floor | ✅ healthy | 3 ms |
+| Thermostat | `192.0.2.131` | WiFi Upper Floor | ✅ healthy | 3 ms |
+| Office Workstation | `192.0.2.132` | LAN Office | ✅ healthy | 1 ms |
+| Automation Server | `192.0.2.64` | LAN Office | ✅ healthy | 3 ms |
 | Network Controller | `192.0.2.151` | LAN Router | ✅ healthy | 4 ms |
 | Bedroom Light 1 | `192.0.2.140` | WiFi Lower Floor | ❓ unknown | — |
 | Bedroom Light 2 | `192.0.2.141` | WiFi Lower Floor | ❓ unknown | — |

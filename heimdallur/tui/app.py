@@ -2,6 +2,7 @@ from __future__ import annotations
 import asyncio
 import json
 import os
+import sqlite3
 import subprocess
 import sys
 import time
@@ -134,6 +135,7 @@ class HeimdallurApp(App):
         self._last_enriched: EnrichedState | None = None
         self._doctor_checks: list[dict] = []
         self._last_doctor_at: float = 0.0
+        self._last_purge_at: float = 0.0
 
     def compose(self) -> ComposeResult:
         return iter([])
@@ -289,7 +291,14 @@ class HeimdallurApp(App):
                     self._inet_prober.probe_all(),
                 )
 
-            await self._store.record_state(state, self._config)
+            # History is best-effort: a busy database must not take down the monitor.
+            try:
+                await self._store.record_state(state, self._config)
+                if time.time() - self._last_purge_at > 86400:
+                    await self._store.purge_old()
+                    self._last_purge_at = time.time()
+            except sqlite3.Error as exc:
+                self.log.warning(f"could not write probe history: {exc}")
 
             router_stats: RouterStats | None = None
             gw_enrichment: dict[str, GatewayEnrichment] = {}
@@ -337,7 +346,10 @@ class HeimdallurApp(App):
                 from heimdallur.core.speed import run_speed_test
                 result = await run_speed_test()
             self._speed_result = result
-            await self._store.record_speed_test(result)
+            try:
+                await self._store.record_speed_test(result)
+            except sqlite3.Error as exc:
+                self.log.warning(f"could not write speed test: {exc}")
             await asyncio.sleep(self._config.speed_test_interval_seconds)
 
     @work(exclusive=True, group="viewer")
