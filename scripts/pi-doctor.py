@@ -130,7 +130,8 @@ class Doctor:
             return
         try:
             with sqlite3.connect(self.db_path) as db:
-                db.execute("select count(*) from probe_events").fetchone()
+                # Keep this cheap: a full scan holds a read lock that blocks the monitor's writes.
+                db.execute("select 1 from probe_events limit 1").fetchone()
             self.add(Check("events db", OK, str(self.db_path)))
         except Exception as exc:
             self.add(Check(
