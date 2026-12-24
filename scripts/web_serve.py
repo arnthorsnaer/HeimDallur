@@ -16,6 +16,7 @@ forwarded to the app subprocess automatically.
 from __future__ import annotations
 
 import argparse
+import ipaddress
 import os
 import time
 from pathlib import Path
@@ -66,6 +67,22 @@ class HeimdallurWebServer(Server):
         )
 
 
+def _bind_and_public_url(host: str, port: int) -> tuple[str, str | None]:
+    """Listen on all interfaces when --host is a name rather than an address.
+
+    At boot a machine's own name can resolve to loopback, which would leave the
+    server unreachable from the rest of the network.
+    """
+    if host == "localhost":
+        return host, None
+    try:
+        ipaddress.ip_address(host)
+    except ValueError:
+        suffix = "" if port == 80 else f":{port}"
+        return "0.0.0.0", f"http://{host}{suffix}"
+    return host, None
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__,
                                      formatter_class=argparse.RawDescriptionHelpFormatter)
@@ -79,10 +96,12 @@ def main() -> None:
     args = parser.parse_args()
 
     command = "python -m heimdallur --mode tui" if args.standalone else "python -m heimdallur --mode view"
+    bind_host, public_url = _bind_and_public_url(args.host, args.port)
     server = HeimdallurWebServer(
         command,
-        host=args.host,
+        host=bind_host,
         port=args.port,
+        public_url=public_url,
         title="Heimdallur",
     )
     print(f"Serving Heimdallur at http://{args.host}:{args.port}/")
